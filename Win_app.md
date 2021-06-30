@@ -60,9 +60,9 @@ DLしたファイルは、展開したあと、実行形式のファイルを ~/
 
 4. pipでインストールできるファイルの準備
 
-Pythonで動かすソフトウェアを準備します。まずはpip3をインストールします。
+Pythonで動かすソフトウェアを準備します。まずはpip3をインストールします。（実行に長い時間がかかることがあります）
 ```
-sudo apt install python3-pip　　//（実行に長い時間がかかることがあります）
+sudo apt install python3-pip
 ```
 （注：Ubuntu 18.04 はPython2とPython3環境が混在しています。pipコマンドはPython2を、pip3コマンドはPython3をデフォルトで呼び出します。<br>
 Python2は事実上使用しないので、Python3で以下説明を行います）
