@@ -1,4 +1,4 @@
-# 2021/06/30 現在 前回のもの(https://github.com/nibb-unix/gitc202011-unix/wiki/answer-ex_P1/) のコピペ
+# 2021/06/30 現在 前回のもの(https://github.com/nibb-unix/gitc202011-unix/wiki/answer-ex_P2/) のコピペ
 
 1.	セパレータはタブ(sep="\t")、ヘッダはなし(header=F)、1列目を行の名前として読み込む（row.names=1）。
 ```
