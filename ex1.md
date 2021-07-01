@@ -1,4 +1,4 @@
-# 2021/06/30 現在 前回のもの(https://github.com/nibb-unix/gitc202011-unix/wiki/ex1/)のコピペ
+# 2021/06/30 現在 前回のもの(https://github.com/nibb-unix/gitc202011-unix/wiki/ex1/　)のコピペ
 
 ### 復習問題１ UNIX 基本コマンド
 #### bias5.nibb.ac.jpにログインした状態で実行してください
