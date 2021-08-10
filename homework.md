@@ -7,7 +7,7 @@
 
 トレーニングコースでのほとんどの操作はUNIXのコマンドラインで行います。UNIXのコマンドラインに慣れていない受講生は、テキストの以下の部分に目を通し、基本的なコマンドは把握しておいて下さい。
 
-[UNIX基礎（予習用）](https://github.com/nibb-unix/gitc202011-unix/blob/master/documents/202011unix_pre.pdf)
+[UNIX基礎（予習用）](https://github.com/nibb-unix/gitc202108-unix/blob/main/documents/202108unix_pre.pdf)
 
 . 上のテキストに目を通す
 
@@ -46,7 +46,7 @@ $ pwd
 
 コースではR初心者向けの講義を行います。Rについての前提知識は不要ですが、以下の手順を実行した上で参加して下さい。その際、必要に応じて予習用テキストを参照して下さい。
 
-[R入門（予習用）](https://github.com/nibb-unix/gitc202011-unix/blob/master/documents/R_intro.pdf)
+[R入門（予習用）](https://github.com/nibb-unix/gitc202108-unix/blob/main/documents/R_intro.pdf)
 
 . （まだの方は）あなたのマシンにRをインストールして下さい。
 + [http://www.r-project.org/](http://www.r-project.org/)にアクセスして、左のメニューからCRANを選び、日本のミラーサイトのどれかを選択してから、指示に従って自分のマシン向けのRをダウンロードしてインストールします。
