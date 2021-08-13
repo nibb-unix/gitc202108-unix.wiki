@@ -1,5 +1,3 @@
-# 2021/06/30 現在 前回のもの(https://github.com/nibb-unix/gitc202011-unix/wiki/answer-ex4,-ex5/) のコピペ
-
 ### 復習問題４ NGS 基本データフォーマット
 
 1.
