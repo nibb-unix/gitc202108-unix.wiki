@@ -1,5 +1,3 @@
-# 2021/06/30 現在 前回のもの(https://github.com/nibb-unix/gitc202011-unix/wiki/ex4/)のコピペ
-
 ### 復習問題４　NGS 基本データフォーマット
 #### bias5 にログインした状態で実行してください
 
