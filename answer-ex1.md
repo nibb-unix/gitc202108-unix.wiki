@@ -1,4 +1,4 @@
-# 2021/06/30 現在 前回のもの(https://github.com/nibb-unix/gitc202011-unix/wiki/answer-ex1/) のコピペ
+# ディレクトリを ~/data/　から ~/gitc/data　に変更済み
 
 ### 復習問題１ UNIX 基本コマンド
 
@@ -10,7 +10,7 @@ mkdir Mouse
 は同義となる。
 
 1. アプリケーション ＞ ユーティリティ ＞ ターミナル
-    1. ```cd ~/data/1_unix/exercise```
+    1. ```cd ~/gitc/data/1_unix/exercise```
     1. ```pwd```
     1. ```ls```
 
@@ -43,7 +43,7 @@ mkdir Mouse
     1. ```grep '^>' mouse.fasta | wc```
 
 5. <u>＊</u>
-    1. ```cd ..``` または ```cd ~/data/1_unix/exercise/test```
+    1. ```cd ..``` または ```cd ~/gitc/data/1_unix/exercise/test```
     1. ```tar zcvf human.tar.gz Human```
     1. ```tar ztvf human.tar.gz```
     1. ```rm -rf Human```
