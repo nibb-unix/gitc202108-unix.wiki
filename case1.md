@@ -1,5 +1,3 @@
-# 2021/06/30 現在 前回のもの(https://github.com/nibb-unix/gitc202011-unix/wiki/case1/) のコピペ
-
 ### 実践演習1　RNA-Seq 解析結果の集計(1)
 
 （以下の実戦演習はローカルPC上で行うこと）
