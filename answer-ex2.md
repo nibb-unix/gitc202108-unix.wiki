@@ -1,5 +1,3 @@
-# 2021/06/30 現在 前回のもの(https://github.com/nibb-unix/gitc202011-unix/wiki/answer-ex2/) のコピペ
-
 ### 復習問題２  R
 ##### （基本演算編）
 1. 
