@@ -1,5 +1,3 @@
-# 2021/06/30 現在 前回のもの(https://github.com/nibb-unix/gitc202011-unix/wiki/answer-ex_P1/) のコピペ
-
 1.	ファイルが 1,2,3,...の順に表示されるのはB)の方。
 ```
 $ paste results/ecoli.{?,1?}.htseq > ecoli.paste_all
