@@ -1,4 +1,4 @@
-# # 2021/06/30 現在 前回のもの(https://github.com/nibb-unix/gitc202011-unix/wiki/ex3/)のコピペ
+# ディレクトリを ~/data/　から ~/gitc/data　に変更済み
 
 ### 復習問題３　統計学入門
 ### 1. 以下のシミュレートしたデータを使って、線形モデルのあてはめを行ってみる。
@@ -103,7 +103,7 @@ compute.null.cosine.genes <- function(alpha){
 
 
 ## main
-dat <- read.delim("~/data/3_statistics/Sato_A_thaliana-P_syringae_arvRpt2_6h_expRatio_full.txt", header=TRUE, row.names=1)
+dat <- read.delim("~/gitc/data/3_statistics/Sato_A_thaliana-P_syringae_arvRpt2_6h_expRatio_full.txt", header=TRUE, row.names=1)
 
 nullCosineMatrixForGene  <- sapply(1:1000, function(x) compute.null.cosine.gene(1))
 
