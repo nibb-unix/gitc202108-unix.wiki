@@ -25,6 +25,14 @@ Windowsのデスクトップに置いたファイルをWSLで扱いたい場合�
 
 WSL上で以下のコマンドを順番に実行します。
 ```
+sudo apt update
+sudo apt dist-upgrade
+```
+
+2. aptコマンドを利用してemacs(テキストエディタ)をインストール
+
+WSL上で以下のコマンドを順番に実行します。
+```
 sudo apt install emacs
 ```
 
@@ -33,17 +41,7 @@ sudo apt install emacs
 emacs --version
 ```
 バージョン表記がされれば成功です。今回インストールしたemacsは"テキストエディタ"というコマで実行します。
-
-
 sudo apt dist-upgrade は更新されたファイルをDLしてアップデートします。時間がかかる場合があります
-
-2. aptコマンドを利用してemacs(テキストエディタ)をインストール
-
-WSL上で以下のコマンドを順番に実行します。
-```
-sudo apt update
-sudo apt dist-upgrade
-```
 
 3. パスを通す
 
