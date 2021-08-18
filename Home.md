@@ -31,7 +31,7 @@
 
 #### 8/26分
 * [[NGS基本データフォーマット|https://github.com/nibb-unix/gitc202108-unix/blob/main/textbook/4_format.pdf]]
-* [[クオリティコントロールとNGS基本ツール|]]
+* [[クオリティコントロールとNGS基本ツール|https://github.com/nibb-unix/gitc202108-unix/blob/main/textbook/4_format.pdf]]
 * [[エディタとスクリプト|https://github.com/nibb-unix/gitc202108-unix/blob/main/textbook/6_editor.pdf]]
 * [[UNIXによるテキストファイル処理|https://github.com/nibb-unix/gitc202108-unix/blob/main/textbook/7_text.pdf]]
 * [[生物情報解析システムの紹介|https://github.com/nibb-unix/gitc202108-unix/blob/main/textbook/8_bias5.pdf]]
