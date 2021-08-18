@@ -24,17 +24,17 @@
 
 カラー版PDF(正常に表示されない場合はダウンロードしてご覧ください)
 #### 8/25分
-* [[ゲノムインフォマティクス・トレーニングコース概要|]]
-* [[UNIX基本コマンド|]]
-* [[R入門|]]
-* [[統計学入門|]]
+* [[ゲノムインフォマティクス・トレーニングコース概要|https://github.com/nibb-unix/gitc202108-unix/blob/main/textbook/0_intro.pdf]]
+* [[UNIX基本コマンド|https://github.com/nibb-unix/gitc202108-unix/blob/main/textbook/1_unix.pdf]]
+* [[R入門|https://github.com/nibb-unix/gitc202108-unix/blob/main/textbook/2_R.pdf]]
+* [[統計学入門|https://github.com/nibb-unix/gitc202108-unix/blob/main/textbook/3_statistics.pdf]]
 
 #### 8/26分
-* [[NGS基本データフォーマット|]]
+* [[NGS基本データフォーマット|https://github.com/nibb-unix/gitc202108-unix/blob/main/textbook/4_format.pdf]]
 * [[クオリティコントロールとNGS基本ツール|]]
-* [[エディタとスクリプト|]]
-* [[UNIXによるテキストファイル処理|]]
-* [[生物情報解析システムの紹介|]]
+* [[エディタとスクリプト|https://github.com/nibb-unix/gitc202108-unix/blob/main/textbook/6_editor.pdf]]
+* [[UNIXによるテキストファイル処理|https://github.com/nibb-unix/gitc202108-unix/blob/main/textbook/7_text.pdf]]
+* [[生物情報解析システムの紹介|https://github.com/nibb-unix/gitc202108-unix/blob/main/textbook/8_bias5.pdf]]
 
 講義資料の著作権は基礎生物学研究所に帰属します。無断転載や営利使用を禁止します。引用等のお問い合わせは内山准教授まで (uchiyama＠nibb.ac.jp：＠は半角に)
 
