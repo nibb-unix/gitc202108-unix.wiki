@@ -10,6 +10,6 @@
 * [Windows UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202108-unix/blob/main/documents/WSL.pdf)
 
 ## 解析用ソフトウェアを自身のPCにインストールする方法
-#### （受講時に必須ではありません）
+#### （超厚生の方はこちらの準備をお願いします。）
 * [[Mac|Mac_app]]
 * [[Windows|Win_app]]
