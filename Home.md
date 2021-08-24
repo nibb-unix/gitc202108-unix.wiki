@@ -47,7 +47,7 @@
 
 ## サンプルデータ
 
-* [[サンプルデータ|]]
+* [[サンプルデータ|https://www.nibb.ac.jp/cproom/gitc/gitc202108.html]]
 
 ## よくある質問
 * [[FAQ|FAQ]]
