@@ -30,10 +30,10 @@ sudo apt update
 
 2. 続けて各種ソフトウェアのインストール
 ```
-sudo apt install emacs
-sudo apt install bowtie2
-sudo apt install samtools
-sudo apt install cutadapt
+sudo apt install emacs #version 26.3
+sudo apt install bowtie2 #version 2.3.5.1
+sudo apt install samtools #version 1.10
+sudo apt install cutadapt #version 2.8
 ```
 
 3. バイナリで実行できるファイル(seqkit)の準備
@@ -56,7 +56,7 @@ Python2は事実上使用しないので、Python3で以下説明を行います
 
 次に、以下のソフトウェアをpip3でインストールします。
 
-cutadapt
+cutadapt #version 3.4
 ```
 　python3 -m pip install --user --upgrade cutadapt
 ```
