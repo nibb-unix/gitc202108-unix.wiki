@@ -51,9 +51,9 @@ export PATH
 さらに"bash_profile"という名前を".bash_profile"に変更します。
 ```
 cd Desktop
-mv bash_profile ~/
+mv bash_profile.txt ~/
 cd ~/
-mv bash_profile .bash_profile
+mv bash_profile.txt .bash_profile
 ```
 
 その後、.bash_profile の内容を反映させます。
