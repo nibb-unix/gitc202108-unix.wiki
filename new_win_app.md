@@ -36,7 +36,24 @@ sudo apt install samtools #version 1.10
 sudo apt install cutadapt #version 2.8
 ```
 
-3. バイナリで実行できるファイル(seqkit)の準備
+3. パスを通す
+DLしたバイナリ形式のファイルや、pip（Pythonパッケージのユーティリティ）でインストールしたファイルは、bashから参照できないのでパスを通します。<br>
+~/.bash_profile を作成・編集し、以下を記載して保存します。
+```
+PATH=$PATH:~/bin
+PATH=$PATH:~/.local/bin
+export PATH
+```
+その後、.bash_profile の内容を反映させます。
+```
+source ~/.bash_profile
+```
+また、ホームディレクトリに bin ディレクトリを作成しておきましょう。
+```
+mkdir ~/bin
+```
+
+4. バイナリで実行できるファイル(seqkit)の準備
 
 以下のソフトウェアをダウンロードします。
 
@@ -45,7 +62,7 @@ seqkit	https://bioinf.shenwei.me/seqkit/download/<br>
 OSを選択する場合、「Ubuntu/Debian」または「Linux」を選んでください。これらのソフトウェアはWSL上で動作するので、Windows版を選択しても動作しません。<br>
 DLしたファイルは、展開したあと、実行形式のファイルを ~/bin に置きます。
 
-4. pipでインストールできるファイルの準備
+5. pipでインストールできるファイルの準備
 
 Pythonで動かすソフトウェアを準備します。まずはpip3をインストールします。（実行に長い時間がかかることがあります）
 ```
