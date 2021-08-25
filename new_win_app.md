@@ -26,10 +26,7 @@ Windowsのデスクトップに置いたファイルをWSLで扱いたい場合�
 WSL上で以下のコマンドを順番に実行します。
 ```
 sudo apt update
-sudo apt dist-upgrade
 ```
-sudo apt dist-upgrade は更新されたファイルをDLしてアップデートします。時間がかかる場合があります
-
 
 2. 続けて各種ソフトウェアのインストール
 ```
