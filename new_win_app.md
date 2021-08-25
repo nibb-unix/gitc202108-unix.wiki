@@ -39,11 +39,22 @@ sudo apt install cutadapt #version 2.8
 3. パスを通す
 DLしたバイナリ形式のファイルや、pip（Pythonパッケージのユーティリティ）でインストールしたファイルは、bashから参照できないのでパスを通します。<br>
 ~/.bash_profile を作成・編集し、以下を記載して保存します。
+
+メモ帳で "bash_profile"というファイルを作成します。ここではデスクトップに保存してください。
 ```
 PATH=$PATH:~/bin
 PATH=$PATH:~/.local/bin
 export PATH
 ```
+その後WSL2を起動し、cd コマンドでデスクトップに移動し、mvコマンドでホームディレクトリ(~)に"bash_profile"を移動させます。
+さらに"bash_profile"という名前を".bash_profile"に変更します。
+```
+cd Desktop
+mv bash_profile ~/
+cd ~/
+mv bash_profile .bash_profile
+```
+
 その後、.bash_profile の内容を反映させます。
 ```
 source ~/.bash_profile
