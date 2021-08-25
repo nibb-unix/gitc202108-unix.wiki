@@ -37,6 +37,7 @@ sudo apt install cutadapt #version 2.8
 ```
 
 3. パスを通す
+
 DLしたバイナリ形式のファイルや、pip（Pythonパッケージのユーティリティ）でインストールしたファイルは、bashから参照できないのでパスを通します。<br>
 ~/.bash_profile を作成・編集し、以下を記載して保存します。
 
