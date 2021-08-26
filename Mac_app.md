@@ -16,7 +16,7 @@ brew tap brewsci/bio
 
 ```
 brew install bowtie2
-brew install fastqc
+brew install fastqc (未インストールの場合）
 brew install seqkit
 brew install cutadapt
 brew install sratoolkit
