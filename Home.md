@@ -39,7 +39,6 @@
 講義資料の著作権は基礎生物学研究所に帰属します。無断転載や営利使用を禁止します。引用等のお問い合わせは内山准教授まで (uchiyama＠nibb.ac.jp：＠は半角に)
 
 #### 講義資料補足
-* [[qsub 実行例|qsub]]
 * [[macOSにおけるhomebrewの使い方|https://github.com/nibb-unix/gitc202108-unix/blob/main/documents/brew.pdf]]
 
 ## 演習問題
@@ -57,7 +56,7 @@
 
 ## アンケート
 受講後、アンケートにご協力ください
-* [受講生]()
+* [受講生](https://forms.gle/oeVjLxzxC3fHreWH7)
 * [聴講生]()
 
 ## Web links
