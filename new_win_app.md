@@ -74,6 +74,11 @@ seqkit	https://bioinf.shenwei.me/seqkit/download/<br>
 OSを選択する場合、「Ubuntu/Debian」または「Linux」を選んでください。これらのソフトウェアはWSL上で動作するので、Windows版を選択しても動作しません。<br>
 DLしたファイルは、展開したあと、実行形式のファイルを ~/bin に置きます。
 
+```
+cd Downloads/
+cp seqkit ~/bin
+```
+
 5. pipでインストールできるファイルの準備
 
 Pythonで動かすソフトウェアを準備します。まずはpip3をインストールします。（実行に長い時間がかかることがあります）
