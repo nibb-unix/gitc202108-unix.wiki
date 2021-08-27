@@ -26,29 +26,32 @@ Windowsのデスクトップに置いたファイルをWSLで扱いたい場合�
 WSL上で以下のコマンドを実行します。
 ```
 sudo apt update
+sudo apt dist-upgrade
 ```
+sudo apt dist-upgrade は更新されたファイルをDLしてアップデートします。時間がかかる場合があります
 
 2. 続けて各種ソフトウェアのインストール
 ```
-sudo apt install emacs #version 26.3
-sudo apt install bowtie2 #version 2.3.5.1
-sudo apt install samtools #version 1.10
-sudo apt install cutadapt #version 2.8
+sudo apt install emacs
+sudo apt install bowtie2
+sudo apt install samtools
+sudo apt install cutadapt
 ```
 
 3. パスを通す
 
 DLしたバイナリ形式のファイルや、pip（Pythonパッケージのユーティリティ）でインストールしたファイルは、bashから参照できないのでパスを通します。<br>
+パスの詳細についてはUNIX基本コマンドで触れていきます。<br>
 ~/.bash_profile を作成・編集し、以下を記載して保存します。
 
-メモ帳で "bash_profile"というファイルを作成します。ここではデスクトップに保存してください。
+メモ帳で "bash_profile.txt"というファイルを作成します。ここではデスクトップに保存してください。
 ```
 PATH=$PATH:~/bin
 PATH=$PATH:~/.local/bin
 export PATH
 ```
-その後WSL2を起動し、cd コマンドでデスクトップに移動し、mvコマンドでホームディレクトリ(~)に"bash_profile"を移動させます。
-さらに"bash_profile"という名前を".bash_profile"に変更します。
+その後WSL2を起動し、cd コマンドでデスクトップに移動し、mvコマンドでホームディレクトリ(~)に"bash_profile.txt"を移動させます。
+さらに"bash_profile.txt"という名前を".bash_profile"に変更します。
 ```
 cd Desktop
 mv bash_profile.txt ~/
