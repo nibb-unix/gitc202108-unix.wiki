@@ -70,6 +70,7 @@ mkdir ~/bin
 以下のソフトウェアをダウンロードします。
 
 seqkit	https://bioinf.shenwei.me/seqkit/download/<br>
+sratoolkit https://trace.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=software
 
 OSを選択する場合、「Ubuntu/Debian」または「Linux」を選んでください。これらのソフトウェアはWSL上で動作するので、Windows版を選択しても動作しません。<br>
 DLしたファイルは、展開したあと、実行形式のファイルを ~/bin に置きます。
