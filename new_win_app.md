@@ -78,6 +78,7 @@ DLしたファイルは、展開したあと、実行形式のファイルを ~/
 ```
 cd Downloads/
 cp seqkit ~/bin
+cp sratoolkit.2.10.9-ubuntu64/bin/* ~/bin/
 ```
 
 5. pipでインストールできるファイルの準備
