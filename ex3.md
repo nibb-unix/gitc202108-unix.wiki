@@ -126,7 +126,7 @@ hist(nullCosineMatrixForGene,
   main="", 
   xlab=expression(paste("Null distribution (", italic(R), ")"))
 )
-abline(v=Rthreshold, col="magenta")
+abline(v=RhoThreshold, col="magenta")
 ```
 
 #### 3-2.データ中のある遺伝子の発現プロファイルと他のある遺伝子の発現プロファイルのコサイン係数が、データ内の全ての遺伝子ペアから偶然得られる値とは有意に異なるかを_p=0.05_を基準に評価するための閾値となるコサイン係数を求める。
