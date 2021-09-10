@@ -115,10 +115,10 @@ histData   <- hist(
   obs, main="", 
   xlab=expression(paste("Observed correlations (", italic(R), ")"))
 )
-abline(v=Rhothreshold, col="magenta")
-labelX <- Rhothreshold
-labelString <- as.character(Rthreshold)
-text(x=Rhothreshold+0.05, y=max(histData$count), 
+abline(v=RhoThreshold, col="magenta")
+labelX <- RhoThreshold
+labelString <- as.character(RhoThreshold)
+text(x=RhoThreshold+0.05, y=max(histData$count), 
      label=expression(paste(italic("R")[p=0.05])),
      adj=c(1,1))
 par(mar=c(5,4,1,1))
