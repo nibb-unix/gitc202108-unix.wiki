@@ -152,7 +152,8 @@ nullCosineMatrixForGene  <- sapply(1:1000, function(x) compute.null.cosine.gene(
 
 obs <- tcosine(dat)[1,-1]
 
-RhoThreshold  <- round(quantile(nullCosineMatrixForGene, 0.975), 3)
+#帰無仮説の相関係数（無作為化したデータから求めた相関係数）の大きい値から2.5パーセンタイルの値を求める
+RhoThreshold  <- round(quantile(nullCosineMatrixForGene, 0.975), 3) 
 
 par(mfrow=c(2,1))
 par(mar=c(4,4,1,1))
@@ -161,7 +162,7 @@ histData   <- hist(
   xlab=expression(paste("Observed correlations (", italic(R), ")"))
 )
 abline(v=RhoThreshold, col="magenta")
-labelX <- RhoThreshold
+labelX      <- RhoThreshold
 labelString <- as.character(RhoThreshold)
 text(x=RhoThreshold+0.05, y=max(histData$count), 
      label=expression(paste(italic("R")[p=0.05])),
