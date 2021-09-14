@@ -3,7 +3,7 @@
 $ paste results/ecoli.{?,1?}.htseq > ecoli.count_all.tmp1
 ```
 
-2.	cut で該当する行を抽出する。
+2.	cut で該当する列を抽出する。
 ```
 $ cut –f 1,2,4,6,8,10,12,14,16,18,20,22,24 ecoli.paste_all > ecoli_count_all.tmp2
 ```
