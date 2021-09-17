@@ -55,11 +55,6 @@
 ## Errata
 * [[Errata|Errata]]
 
-## アンケート
-受講後、アンケートにご協力ください
-* [受講生](https://forms.gle/oeVjLxzxC3fHreWH7)
-* [聴講生](https://forms.gle/8s1mtwPtY8QU4sQW8)
-
 ## Web links
 R
 - [R home](http://cran.r-project.org/)
@@ -98,3 +93,8 @@ R
     - Macを使った解析の基本、Mac購入から設定等の情報も 2019年に全面改訂された最新版
 - [バイオサイエンスの統計学　正しく活用するための実践理論](https://www.nankodo.co.jp/g/g9784524220366/)
     - 発行年月は古いですが、統計の基礎や検定の選び方について充実した教科書。分散を計算する際にn-1を使う証明も丁寧に記載されています。
+
+## アンケート
+受講後、アンケートにご協力ください
+* [受講生](https://forms.gle/oeVjLxzxC3fHreWH7)
+* [聴講生](https://forms.gle/8s1mtwPtY8QU4sQW8)
